@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.repo;import org.dockerDemo.dockerPlusPosrgres.entity.WeekOfDays;import org.springframework.data.jpa.repository.JpaRepository;import org.springframework.stereotype.Repository;@Repositorypublic interface WeekOfDocterRepo extends JpaRepository<WeekOfDays,Long> {}

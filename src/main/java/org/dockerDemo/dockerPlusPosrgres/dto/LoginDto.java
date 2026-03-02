@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.dto;import lombok.Data;@Datapublic class LoginDto {    private String JWT_TOKEN;}

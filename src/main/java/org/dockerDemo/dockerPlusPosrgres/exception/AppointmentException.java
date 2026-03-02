@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.exception;public class AppointmentException extends RuntimeException{    public AppointmentException(String appointment) {        super(appointment);    }}

@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.dto;import lombok.Data;import org.dockerDemo.dockerPlusPosrgres.entity.Status;@Datapublic class AppointmentStatusUpdateDto {    private Status status;}

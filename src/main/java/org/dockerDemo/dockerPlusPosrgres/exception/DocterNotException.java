@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.exception;public class DocterNotException extends RuntimeException{    public DocterNotException(String docterNotFound) {        super(docterNotFound);    }}

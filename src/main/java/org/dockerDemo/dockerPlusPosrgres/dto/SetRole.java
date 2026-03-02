@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.dto;import lombok.AllArgsConstructor;import lombok.Data;import lombok.NoArgsConstructor;import org.dockerDemo.dockerPlusPosrgres.entity.Role;@Data@AllArgsConstructor@NoArgsConstructorpublic class SetRole {    private Role role;}

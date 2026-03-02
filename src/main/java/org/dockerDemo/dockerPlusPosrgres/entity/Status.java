@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.entity;public enum Status {    PENDING,    APPROVED,    CANCELLED,    COMPLETED}

@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.entity;public enum NotificationType {    APPOINTMENT_BOOKED,    APPOINTMENT_APPROVED,    APPOINTMENT_CANCELLED,    APPOINTMENT_COMPLETED,    MEDICAL_RECORD_ADDED,    GENERAL,    REMINDER}

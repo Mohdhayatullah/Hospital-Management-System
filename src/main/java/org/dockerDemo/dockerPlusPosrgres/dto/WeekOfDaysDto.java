@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.dto;import lombok.Data;import org.dockerDemo.dockerPlusPosrgres.entity.Days;import java.util.ArrayList;import java.util.List;@Datapublic class WeekOfDaysDto {    private Long docter_id;    private List<Days> list = new ArrayList<>();}

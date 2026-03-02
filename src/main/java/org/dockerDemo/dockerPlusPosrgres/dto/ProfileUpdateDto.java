@@ -1,0 +1,1 @@
+package org.dockerDemo.dockerPlusPosrgres.dto;import lombok.Data;@Datapublic class ProfileUpdateDto {    private String name;    private Byte age;    private String contactNo;    private String email;}

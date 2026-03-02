@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: dockerPlusPosrgres
+#  jackson:
+#    time-zone: Asia/Kolkata
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/appointment_HospitalManagementSystem
+    username: hayat
+    password: hayat123
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: 'update'
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  jwt:
+    secret:
+      key: ethctewcfdcf43564325fcsdv54353csdv43iuy4x3rxhjxbhgdhsftegfywgybxegshnfwgjvzftytwquxgwhfty===jsgy3u
+    ex:
+      time: 7d
